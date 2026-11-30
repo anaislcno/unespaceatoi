@@ -1,0 +1,12 @@
+.home {
+  .title {
+    &--major {
+      font-size: clamp(
+        2rem,
+        calc(1.667rem + 0.417vw),
+        2.75rem
+      ); // 32 at 320px and 44 at 1280px and more
+      font-weight: 600;
+    }
+  }
+}

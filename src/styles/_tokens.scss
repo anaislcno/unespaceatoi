@@ -1,0 +1,29 @@
+@import "@fontsource/aileron/300.css";
+@import "@fontsource/aileron/400.css";
+@import "@fontsource/aileron/400-italic.css";
+@import "@fontsource/league-spartan/500.css";
+@import "@fontsource/league-spartan/600.css";
+
+:root {
+  // 1. Palette : les couleurs brutes
+  --purple: hsl(331, 39%, 24%);
+  --cream: hsl(59, 100%, 88%);
+  --neutral-0: oklch(100% 0 0);
+  --neutral-900: oklch(22% 0.01 150);
+
+  // 2. Rôles : ce qu'on utilise dans les composants
+  --color-bg: var(--neutral-0);
+  --color-surface: var(--cream);
+  --color-text: var(--purple);
+  --color-primary: var(--purple);
+
+  // Espacements, arrondis
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+  --radius-m: 0.75rem;
+
+  // Fonts
+  --font-title: "League Spartan", sans-serif;
+  --font-body: "Aileron", sans-serif;
+}
