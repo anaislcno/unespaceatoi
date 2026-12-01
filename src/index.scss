@@ -7,10 +7,10 @@
 }
 
 body {
-  // font-family: "Poppins", sans-serif;
   background: url("./assets/bg.jpg") center / cover no-repeat;
+  // background: #e8e4df url("./assets/fond-final.svg") repeat;
+  // background-size: 470px 400px;
   font-weight: 400;
-  min-height: 100vh;
   min-height: 100dvh;
   font-family: var(--font-body);
 }
@@ -19,12 +19,7 @@ main {
   position: relative;
   max-width: 1120px;
   margin: auto;
-}
-
-footer {
-  position: absolute;
-  bottom: 0;
-  width: 100%;
+  max-width: 1120px;
 }
 
 h1 {
@@ -35,6 +30,24 @@ h1 {
     2rem
   ); // 28 at 320px and 32 at 1280px and more
   font-weight: 600;
-  color: var(--color-text);
+  color: var(--purple);
   font-family: var(--font-title);
+}
+
+button {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--fs-16);
+  line-height: 1.5rem;
+  color: var(--cream);
+  background-color: var(--purple);
+  border: none;
+  border-radius: var(--sp-24);
+  padding: var(--sp-8) var(--sp-16);
+  cursor: pointer;
+  max-width: fit-content;
+
+  &:hover {
+    background-color: var(--purple-light);
+  }
 }

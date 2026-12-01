@@ -10,6 +10,9 @@ function Header() {
           Accueil
         </NavLink>
         <NavLink to="/a-propos">À propos</NavLink>
+        <NavLink to="/trauma">Trauma</NavLink>
+        <NavLink to="/contact">Contact</NavLink>
+        <NavLink to="/faq">FAQ</NavLink>
       </nav>
     </header>
   );

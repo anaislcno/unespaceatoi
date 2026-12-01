@@ -1,0 +1,17 @@
+footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--purple);
+  color: var(--cream);
+  gap: var(--sp-16);
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}
