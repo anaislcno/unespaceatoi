@@ -2,7 +2,7 @@ footer {
   position: absolute;
   bottom: 0;
   width: 100%;
-  min-height: 44px;
+  min-height: 55px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -10,8 +10,15 @@ footer {
   color: var(--cream);
   gap: var(--sp-16);
 
-  svg {
+  a {
+    color: var(--cream);
+    text-decoration: none;
     width: 24px;
     height: 24px;
+
+    svg {
+      width: 24px;
+      height: 24px;
+    }
   }
 }

@@ -5,6 +5,7 @@ import About from "./About";
 import NotFound from "./NotFound";
 import Trauma from "./Trauma";
 import FAQ from "./FAQ";
+import Contact from "./Contact/Contact";
 
 export default function App() {
   return (
@@ -14,6 +15,7 @@ export default function App() {
         <Route path="a-propos" element={<About />} />
         <Route path="*" element={<NotFound />} />
         <Route path="trauma" element={<Trauma />} />
+        <Route path="contact" element={<Contact />} />
         <Route path="faq" element={<FAQ />} />
       </Route>
     </Routes>
