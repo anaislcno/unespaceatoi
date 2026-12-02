@@ -45,8 +45,23 @@ button {
   padding: var(--sp-8) var(--sp-16);
   cursor: pointer;
   max-width: fit-content;
+  display: flex;
+  align-items: center;
+
+  &:has(svg) {
+    gap: var(--sp-8);
+  }
 
   &:hover {
     background-color: var(--purple-light);
+  }
+}
+
+.button--secondary {
+  background-color: var(--cream);
+  color: var(--purple);
+
+  &:hover {
+    background-color: var(--cream-butter);
   }
 }

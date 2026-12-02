@@ -1,16 +1,30 @@
-footer {
+.footer {
   position: absolute;
   bottom: 0;
   width: 100%;
   min-height: 55px;
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
   background-color: var(--purple);
   color: var(--cream);
   gap: var(--sp-16);
+  border-radius: 250px 250px 0 0;
+  padding: var(--sp-24);
 
-  a {
+  &__invit {
+    font-family: var(--font-title);
+    font-size: var(--fs-24);
+  }
+
+  div {
+    display: flex;
+    gap: var(--sp-16);
+    align-items: center;
+    justify-content: center;
+  }
+
+  a:has(svg) {
     color: var(--cream);
     text-decoration: none;
     width: 24px;
@@ -19,6 +33,21 @@ footer {
     svg {
       width: 24px;
       height: 24px;
+    }
+  }
+
+  &__mentions {
+    a {
+      color: var(--cream);
+      text-decoration: none;
+      font-weight: 300;
+    }
+  }
+
+  .button--secondary {
+    a {
+      color: var(--purple);
+      text-decoration: none;
     }
   }
 }

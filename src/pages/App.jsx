@@ -4,7 +4,7 @@ import Home from "./Home/Home";
 import About from "./About";
 import NotFound from "./NotFound";
 import Trauma from "./Trauma";
-import FAQ from "./FAQ";
+import FAQ from "./Faq/Faq";
 import Contact from "./Contact/Contact";
 
 export default function App() {
