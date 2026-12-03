@@ -1,9 +1,9 @@
 import { Routes, Route } from "react-router";
 import Layout from "../components/Layout/Layout";
 import Home from "./Home/Home";
-import About from "./About";
+import About from "./About/About";
 import NotFound from "./NotFound";
-import Trauma from "./Trauma";
+import Trauma from "./Trauma/Trauma";
 import FAQ from "./Faq/Faq";
 import Contact from "./Contact/Contact";
 

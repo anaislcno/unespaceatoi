@@ -1,10 +1,17 @@
 .accordion {
-  padding: 0 var(--sp-24);
   background-color: var(--cream);
-  border-radius: var(--sp-24);
+  border-radius: var(--sp-32);
+  flex: 1 1 520px;
+  min-width: 0;
+  padding: var(--sp-16) var(--sp-32);
+
+  @media (max-width: 900px) {
+    font-size: var(--fs-14);
+    padding: var(--sp-16) var(--sp-24);
+  }
 
   &__item {
-    border-bottom: 1px solid var(--purple-light);
+    border-bottom: 1px solid rgba(121, 57, 87, 0.2);
     padding: var(--sp-16) 0;
     color: var(--purple);
     width: 100%;
@@ -14,9 +21,11 @@
     summary {
       display: flex;
       align-items: center;
+      justify-content: space-between;
       gap: var(--sp-8);
       font-family: var(--font-title);
       font-size: var(--fs-18);
+      cursor: pointer;
 
       ::marker {
         display: none;
@@ -30,7 +39,7 @@
 
   details {
     p {
-      cursor: pointer;
+      padding-top: var(--sp-16);
       font-weight: 300;
     }
   }

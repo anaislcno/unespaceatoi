@@ -1,7 +1,7 @@
 header {
   max-width: 1120px;
   margin: 0 auto;
-  padding: var(--sp-28) 0;
+  padding: var(--sp-28) var(--sp-24);
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -21,14 +21,18 @@ header {
     gap: var(--sp-16);
 
     a {
-      text-decoration: none;
-      color: var(--purple);
       font-weight: 600;
       font-size: var(--fs-16);
       border-bottom: 1px solid transparent;
 
-      &.active {
+      &:hover {
         border-bottom: 1px solid var(--purple);
+        color: var(--purple);
+      }
+
+      &.active {
+        border-bottom: 1px solid var(--purple-light);
+        color: var(--purple-light);
       }
     }
   }

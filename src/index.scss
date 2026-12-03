@@ -17,17 +17,26 @@ body {
 
 main {
   position: relative;
-  max-width: 1120px;
   margin: auto;
 }
 
 h1 {
-  text-align: center;
   font-size: clamp(
     1.75rem,
     calc(1.667rem + 0.417vw),
     2rem
   ); // 28 at 320px and 32 at 1280px and more
+  font-weight: 600;
+  color: var(--purple);
+  font-family: var(--font-title);
+}
+
+h2 {
+  font-size: clamp(
+    1.5rem,
+    calc(1.333rem + 0.833vw),
+    2rem
+  ); // 24 at 320px and 32 at 1280px and more
   font-weight: 600;
   color: var(--purple);
   font-family: var(--font-title);
@@ -55,6 +64,17 @@ button {
   &:hover {
     background-color: var(--purple-light);
   }
+
+  &:has(a) {
+    a {
+      color: var(--cream);
+      text-decoration: none;
+
+      &:hover {
+        color: var(--cream);
+      }
+    }
+  }
 }
 
 .button--secondary {
@@ -63,5 +83,19 @@ button {
 
   &:hover {
     background-color: var(--cream-butter);
+  }
+}
+
+p,
+i {
+  color: var(--purple);
+}
+
+a {
+  color: var(--purple);
+  text-decoration: none;
+
+  &:hover {
+    color: var(--purple-light);
   }
 }

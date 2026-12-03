@@ -2,6 +2,17 @@
   display: flex;
   gap: var(--sp-36);
   justify-content: center;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 64px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: var(--sp-48) var(--sp-24);
+  max-width: 1120px;
+
+  @media (max-width: 900px) {
+    gap: var(--sp-24);
+  }
 
   h1 {
     font-size: var(--fs-40);
@@ -11,15 +22,37 @@
     display: flex;
     flex-direction: column;
     gap: var(--sp-8);
+    align-items: flex-start;
+
+    flex: 1 1 280px;
+    max-width: 380px;
+
+    @media (max-width: 900px) {
+      align-items: center;
+    }
 
     &--light {
       font-weight: 300;
     }
 
     img {
+      margin-top: var(--sp-36);
       height: 300px;
       object-fit: contain;
       width: fit-content;
+
+      @media (max-width: 900px) {
+        margin-top: var(--sp-24);
+        height: 200px;
+      }
     }
   }
+
+//   .accordion {
+//     flex: 1 1 520px;
+//     min-width: 0;
+//     padding: 16px 32px;
+//     background: #f8f2d8;
+//     border-radius: 32px;
+//   }
 }

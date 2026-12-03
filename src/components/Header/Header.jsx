@@ -4,7 +4,7 @@ import "./header.scss";
 function Header() {
   return (
     <header>
-      <div className="logo">un espace à toi</div>
+      <div className="logo"><a href="/">un espace à toi</a></div>
       <nav>
         <NavLink to="/" end>
           Accueil
