@@ -17,6 +17,8 @@ export default function App() {
         <Route path="trauma" element={<Trauma />} />
         <Route path="contact" element={<Contact />} />
         <Route path="faq" element={<FAQ />} />
+        {/* <Route path="accessibilite" element={<Accessibility />} /> */}
+        {/* <Route path="politique-de-confidentialite" element={<PrivacyPolicy />} /> */}
       </Route>
     </Routes>
   );

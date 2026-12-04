@@ -4,7 +4,7 @@ import { Tiktok, Instagram } from "@thesvg/react";
 function Footer() {
   return (
     <footer className="footer">
-      <p className="footer__invit">On en parle?</p>
+      <p className="footer__invit">On en parle ?</p>
       <button className="button--secondary"><a href="/contact" rel="noopener noreferrer">Me contacter</a></button>
       <div className="footer__socials">
         <a

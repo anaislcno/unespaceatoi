@@ -1,6 +1,6 @@
 import Accordion from "../../components/Accordion/Accordion";
 import "./faq.scss";
-import Patch from "../../assets/flower-patch.png";
+import patch from "../../assets/flower-patch.png";
 
 function FAQ() {
   return (
@@ -17,7 +17,7 @@ function FAQ() {
           certaines de vos interrogations restent sans réponse, n'hésitez pas à
           me contacter.
         </p>
-        <img src={Patch} aria-hidden="true" />
+        <img src={patch} aria-hidden="true" />
       </div>
       <Accordion />
     </div>
