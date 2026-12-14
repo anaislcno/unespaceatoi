@@ -13,6 +13,8 @@ header {
     font-weight: 600;
     text-decoration: none;
     min-height: 44px;
+    display: flex;
+    align-items: center;
   }
 
   nav {
@@ -26,13 +28,103 @@ header {
       border-bottom: 1px solid transparent;
 
       &:hover {
-        border-bottom: 1px solid var(--purple);
+        border-bottom: 1px solid currentColor;
         color: var(--purple);
       }
 
       &.active {
-        border-bottom: 1px solid var(--purple-light);
+        border-bottom: 1px solid currentColor;
         color: var(--purple-light);
+      }
+    }
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-wrap: nowrap;
+
+    .logo,
+    .menu-toggle {
+      position: relative;
+      z-index: 20;
+    }
+
+    .menu-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-width: none;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      border: 0;
+      background: none;
+      color: var(--purple);
+      cursor: pointer;
+
+      &:hover {
+        background-color: transparent;
+        border: 1px solid var(--purple);
+        border-radius: var(--sp-12);
+      }
+    }
+
+    nav {
+      display: none;
+
+      &.is-open {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        position: fixed;
+        inset: 0;
+        z-index: 10;
+        padding: 96px var(--sp-24) var(--sp-24); 
+        overflow-y: auto;
+        background: #f0eee9 url("../../assets/bg.jpg") repeat;
+        background-size: 470px 400px;
+      }
+
+      a {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 64px;
+        padding: 0 var(--sp-8);
+        font-family: var(--font-title);
+        font-size: var(--sp-28);
+        font-weight: 500;
+        box-shadow: inset 0 1px 0 rgb(86 38 61 / 22%);
+
+        &:hover {
+          color: var(--purple-light);
+        }
+
+        &:last-child {
+          box-shadow:
+            inset 0 1px 0 rgb(86 38 61 / 22%),
+            inset 0 -1px 0 rgb(86 38 61 / 22%);
+        }
+
+        &,
+        &:hover,
+        &.active {
+          border-bottom: 0;
+        }
+
+        &.active::after {
+          content: "";
+          width: 10px;
+          height: 10px;
+          border-radius: 50%;
+          background: currentcolor;
+        }
       }
     }
   }

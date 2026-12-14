@@ -40,15 +40,15 @@
     }
 
     @media (max-width: 450px) {
-      height: 180px;
+      max-width: 200px;
     }
 
-    // img {
-    //   display: block;
-    //   width: 100%;
-    //   height: 100%;
-    //   object-fit: cover;
-    // }
+    img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
   }
 
   &__deco {
@@ -56,5 +56,11 @@
     bottom: -95px;
     right: -45px;
     height: 300px;
+
+    @media (max-width: 450px) {
+      height: 180px;
+      bottom: -55px;
+      right: -20px;
+    }
   }
 }

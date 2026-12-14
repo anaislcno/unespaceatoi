@@ -1,5 +1,6 @@
 import "./about.scss";
 import rusty from "../../assets/rusty-flower.png";
+import test from "../../assets/test.jpeg"
 
 function About() {
   return (
@@ -8,8 +9,7 @@ function About() {
         <div className="about__content">
           <p>
             <i>
-              Margaux G, Psychologue clinicienne – Psychothérapie individuelle
-              en ligne pour adolescents et adultes.
+              Derrière la psychologue, il y a avant tout une personne.
             </i>
           </p>
           <h1>Faire connaissance</h1>
@@ -25,7 +25,7 @@ function About() {
           </p> */}
         </div>
         <div className="about__arch">
-          {/* <img src={orchid} aria-hidden="true" /> */}
+          <img src={test} aria-hidden="true" />
         </div>
         <img className="about__deco" src={rusty} aria-hidden="true" />
       </section>

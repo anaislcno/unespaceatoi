@@ -20,15 +20,20 @@ main {
   margin: auto;
 }
 
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  color: var(--purple);
+  font-family: var(--font-title);
+}
+
 h1 {
   font-size: clamp(
     1.75rem,
     calc(1.667rem + 0.417vw),
     2rem
   ); // 28 at 320px and 32 at 1280px and more
-  font-weight: 600;
-  color: var(--purple);
-  font-family: var(--font-title);
 }
 
 h2 {
@@ -37,9 +42,11 @@ h2 {
     calc(1.333rem + 0.833vw),
     2rem
   ); // 24 at 320px and 32 at 1280px and more
-  font-weight: 600;
-  color: var(--purple);
-  font-family: var(--font-title);
+}
+
+h3 {
+  // font-size: clamp();
+  font-size: 26px;
 }
 
 button {

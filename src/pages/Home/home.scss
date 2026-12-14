@@ -70,35 +70,120 @@
   }
 
   &__presentation {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 56px;
     width: 100%;
     margin: 0 auto;
     padding: var(--sp-48);
     background-color: var(--off-white);
 
+    &--container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 56px;
+      max-width: 1040px;
+      margin: auto;
+
+      @media (max-width: 600px) {
+        flex-direction: column;
+        gap: var(--sp-24);
+      }
+
+      p {
+        font-weight: 300;
+      }
+
+      img {
+        flex: 1 1 350px;
+        max-width: 350px;
+        object-fit: cover;
+
+        @media (max-width: 600px) {
+          max-height: 250px;
+        }
+      }
+
+      div {
+        flex: 1 1 750px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+
+        @media (max-width: 600px) {
+          flex: auto;
+        }
+      }
+    }
+  }
+
+  &__approach {
+    padding: var(--sp-48);
+    max-width: 1040px;
+    margin: auto;
+
+    @media (max-width: 600px) {
+      padding: var(--sp-24);
+    }
+
+    h2 {
+      margin: var(--sp-24) 0;
+    }
+
     p {
       font-weight: 300;
     }
 
-    img {
-      flex: 1 1 300px;
-      max-width: 350px;
-      object-fit: cover;
+    &--main {
+      border-bottom: 0.5px solid var(--purple-light);
+      padding-bottom: var(--sp-48);
+      border: none;
 
       @media (max-width: 600px) {
-        max-width: 250px;
+        padding-bottom: var(--sp-24) 0 0;
+      }
+
+      @media (max-width: 600px) {
+        & + .home__approach--second {
+          flex-direction: column-reverse;
+        }
       }
     }
 
-    div {
-      flex: 1 1 320px;
+    &--second {
       display: flex;
-      flex-direction: column;
-      gap: 24px;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--sp-24) var(--sp-48);
+      padding: var(--sp-48) 0;
+      border-bottom: 0.5px solid var(--purple-light);
+
+      &:last-child {
+        border: none;
+        padding-bottom: 0;
+      }
+
+      @media (max-width: 600px) {
+        gap: var(--sp-24);
+        padding: var(--sp-24) 0 0;
+        justify-content: center;
+        border: none;
+      }
+
+      img {
+        max-width: 150px;
+        flex: 0 0 150px;
+        object-fit: contain;
+      }
+
+      div {
+        flex: 1 1 420px;
+        display: flex;
+        flex-direction: column;
+        gap: var(--sp-16);
+
+        @media (max-width: 600px) {
+          flex: 1 1 260px;
+        }
+      }
     }
   }
 }

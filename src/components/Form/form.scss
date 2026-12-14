@@ -57,7 +57,7 @@
   }
 
   legend {
-    margin-bottom: var(--sp-8);
+    padding: var(--sp-8) 0;
   }
 
   fieldset {
@@ -87,6 +87,10 @@
       align-items: center;
       gap: var(--sp-8);
     }
+  }
+
+  button {
+    width: fit-content;
   }
 
   .required {

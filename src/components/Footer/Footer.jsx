@@ -29,9 +29,6 @@ function Footer() {
         <a href="" target="_blank" rel="noopener noreferrer">
           Accessibilité : non conforme
         </a>
-        <a href="" target="_blank" rel="noopener noreferrer">
-          Mentions légales
-        </a>
       </div>
     </footer>
   );

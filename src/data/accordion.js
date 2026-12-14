@@ -11,12 +11,12 @@ export const faqList = [
     content:
       "J'accompagne les adolescents et les adultes, exclusivement en téléconsultation. Pour les personnes mineures, l'accord parental est nécessaire, dans le respect du cadre légal applicable.",
   },
-  {
-    id: "3",
-    title: "Quels sont vos horaires de consultation ?",
-    content:
-      "Je vous accueille du lundi au vendredi, de 14 h à 20 h, sur rendez-vous.",
-  },
+  // {
+  //   id: "3",
+  //   title: "Quels sont vos horaires de consultation ?",
+  //   content:
+  //     "Je vous accueille du lundi au vendredi, de 14 h à 20 h, sur rendez-vous.",
+  // },
   {
     id: "4",
     title:
@@ -26,7 +26,7 @@ export const faqList = [
   },
   {
     id: "5",
-    title: "Les consultations sont-elles remboursées ?",
+    title: "Les consultations sont-elles remboursées ? ///////////",
     content:
       "Je ne suis pas conventionnée dans le cadre du dispositif Mon soutien psy. Mes consultations ne sont donc pas prises en charge par l'Assurance Maladie au titre de ce dispositif. Cependant, de nombreuses mutuelles proposent un remboursement partiel ou total de certaines consultations psychologiques. Je peux vous fournir une facture afin que vous puissiez effectuer votre demande de remboursement auprès de votre mutuelle.",
   },
