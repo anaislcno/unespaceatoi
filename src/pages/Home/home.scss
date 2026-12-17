@@ -33,18 +33,18 @@
 
   &__arch {
     flex: 1 1 300px;
-    max-width: 400px;
-    height: 500px;
+    max-width: 350px;
+    height: 445px;
     margin: 0 auto;
     overflow: hidden;
     border-radius: 999px 999px 20px 20px;
 
     @media (max-width: 600px) {
-      height: 380px;
+      height: 350px;
     }
 
     @media (max-width: 450px) {
-      height: 280px;
+      height: 250px;
     }
 
     img {
@@ -80,7 +80,7 @@
       align-items: center;
       justify-content: center;
       gap: 56px;
-      max-width: 1040px;
+      max-width: 920px;
       margin: auto;
 
       @media (max-width: 600px) {
@@ -135,10 +135,10 @@
     &--main {
       border-bottom: 0.5px solid var(--purple-light);
       padding-bottom: var(--sp-48);
-      border: none;
 
       @media (max-width: 600px) {
         padding-bottom: var(--sp-24) 0 0;
+        border: none;
       }
 
       @media (max-width: 600px) {

@@ -31,9 +31,9 @@ h3 {
 h1 {
   font-size: clamp(
     1.75rem,
-    calc(1.667rem + 0.417vw),
-    2rem
-  ); // 28 at 320px and 32 at 1280px and more
+    1.5rem + 1.25vw,
+    2.5rem
+  ); // 28 at 320px and 40 at 1280px and more
 }
 
 h2 {
@@ -95,7 +95,7 @@ button {
 
 p,
 i {
-  color: var(--purple);
+  color: var(--purple--dark);
 }
 
 a {

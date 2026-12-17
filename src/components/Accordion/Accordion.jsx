@@ -1,5 +1,6 @@
-import { faqList } from "../../data/accordion";
+import Markdown from "react-markdown";
 import { ChevronDownGlassOutlineIcon } from "@thesvg/ui-react";
+import { faqList } from "../../data/accordion";
 import "./accordion.scss";
 
 function Accordion() {
@@ -9,9 +10,12 @@ function Accordion() {
         <details className="accordion__item" key={faq.id} name="faq">
           <summary>
             {faq.title}
-            <ChevronDownGlassOutlineIcon aria-hidden="true" className="chevron" />
+            <ChevronDownGlassOutlineIcon
+              aria-hidden="true"
+              className="chevron"
+            />
           </summary>
-          <p>{faq.content}</p>
+          <Markdown>{faq.content}</Markdown>
         </details>
       ))}
     </div>
